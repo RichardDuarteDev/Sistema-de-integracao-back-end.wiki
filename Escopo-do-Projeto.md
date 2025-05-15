@@ -2,7 +2,8 @@
 #### Esta imagem apenas representa um esboço, um rascunho do processo, representa um estágio inicial de um pensamento!
 Diferença Entre SOAP & REST, no projeto estamo utilizando a tecnologia REST, por conta do Roteamento ser em HTTP. é Mais leve e menos acoplada.
 
-![Captura de tela 2025-05-15 133201](https://github.com/user-attachments/assets/17ce8dc3-40e9-43f3-8fce-b068751bfb02)
+![Captura de tela 2025-05-15 151732](https://github.com/user-attachments/assets/596c81bf-733b-4746-8fa6-d1c99e7a4dda)
+
 
 ### Aplicação Camada back-end
 Aplicação desenvolvida em SDK 7 - API utilizando a técnologia REST 

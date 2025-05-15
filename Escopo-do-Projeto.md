@@ -1,5 +1,5 @@
 ### Definição de Conceito
-** Esta imagem apenas representa um esboço, um rascunho do processo, representa um estágio inicial de um pensamento!**
+## Esta imagem apenas representa um esboço, um rascunho do processo, representa um estágio inicial de um pensamento!
 Diferença Entre SOAP & REST, no projeto estamo utilizando a tecnologia REST, por conta do Roteamento ser em HTTP. é Mais leve e menos acoplada.
 
 ![Captura de tela 2025-05-15 133201](https://github.com/user-attachments/assets/17ce8dc3-40e9-43f3-8fce-b068751bfb02)

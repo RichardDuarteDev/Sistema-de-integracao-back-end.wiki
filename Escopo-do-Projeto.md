@@ -11,7 +11,7 @@ Aplicação desenvolvida em SDK 7 - API utilizando a técnologia REST
 ![Captura de tela 2025-04-24 220423](https://github.com/user-attachments/assets/34dfdb7f-2041-4f1d-8bcb-9423cc29939b)
 
 ### Modelo Arquitetural
-Diagrama de elevação de maturidade do projeto com scalabilidade elastica!
+Diagrama de elevação de maturidade do projeto
 
 <img width="639" alt="437254434-64cc1a19-b959-4710-adaf-9c9c095a513c" src="https://github.com/user-attachments/assets/d4f2f167-0019-432c-9bb2-bd373a6ce591" />
 
